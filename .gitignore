@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+# Local runtime database and SQLite journal files contain machine-specific state.
+data/*.sqlite
+data/*.sqlite-*
+data/*.db
+data/*.db-*
+# AI Studio working logs are not part of the application source release.
+.aistudio/
+# Unreferenced AI Studio prompt captures are not app assets.
+public/assets/aistudio/

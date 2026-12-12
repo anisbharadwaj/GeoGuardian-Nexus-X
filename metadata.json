@@ -1,0 +1,6 @@
+{
+  "name": "GeoGuardian Nexus X",
+  "description": "AI-powered 3D flood, landslide, and multi-hazard disaster intelligence platform for Assam and Northeast India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
