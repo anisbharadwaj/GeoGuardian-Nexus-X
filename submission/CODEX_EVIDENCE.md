@@ -20,7 +20,7 @@ GeoGuardian Nexus X is a flood and landslide risk dashboard for Assam. Its sourc
 
 - Installed the declared dependencies for this GeoGuardian project and opened the local app at `http://localhost:3000`.
 - The Guwahati dashboard rendered. The app labeled unavailable feeds and used cached/fallback values where applicable.
-- npm required `--legacy-peer-deps` because the manifest resolves Vite 8.4 with esbuild 0.25, while Vite declares an optional esbuild peer range beginning at 0.27.
+- The first GitHub Actions run exposed two repository setup issues: the workflow ran `npm ci` without a committed `package-lock.json`, and the declared esbuild range did not match Vite 8's optional peer range. These were corrected after the initial push; see the follow-up commit.
 
 ## Models and fallback behavior
 

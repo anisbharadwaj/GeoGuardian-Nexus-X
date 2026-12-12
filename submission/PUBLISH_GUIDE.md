@@ -33,11 +33,11 @@ If Git asks for your identity, configure the name and email you want associated 
 For a local runnable release, use a supported Node.js version, then run:
 
 ```powershell
-npm install --legacy-peer-deps
+npm install
 npm run dev
 ```
 
-Open `http://localhost:3000`. The legacy peer option is currently needed by the dependency versions in this project. A localhost address is not a public demo URL; for a live URL, deploy the app to a host that supports its Express server and set secrets such as `GEMINI_API_KEY` in the host's secret settings.
+Open `http://localhost:3000`. A localhost address is not a public demo URL; for a live URL, deploy the app to a host that supports its Express server and set secrets such as `GEMINI_API_KEY` in the host's secret settings.
 
 ## 5. Finish the submission
 
